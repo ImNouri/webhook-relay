@@ -197,7 +197,7 @@ function EndpointEventsInner() {
           <li className="rounded-2xl border border-dashed border-line p-10 text-center">
             <p className="text-sm font-medium">No events yet</p>
             <p className="mt-1 text-sm text-muted">
-              POST a signed webhook to this endpoint's ingest URL.
+              POST a signed webhook to the ingest URL for this endpoint.
             </p>
           </li>
         )}
