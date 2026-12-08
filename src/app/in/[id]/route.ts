@@ -41,6 +41,7 @@ export async function POST(
   const rawBody = await request.text();
   const signature = request.headers.get("x-signature");
 
+  console.log("[ingest] secretLen", endpoint.secret?.length, "sig", signature, "bodyLen", rawBody.length);
   if (!verifySignature(endpoint.secret, rawBody, signature)) {
     return NextResponse.json({ error: "Invalid signature" }, { status: 401 });
   }

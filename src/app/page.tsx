@@ -131,6 +131,12 @@ export default function Home() {
             >
               /in/{ep.id}
             </a>
+            <a
+              href={`/endpoints/${ep.id}`}
+              className="mt-2 inline-block text-xs text-muted transition hover:text-ink"
+            >
+              View events →
+            </a>
 
             <div className="mt-3 flex items-center gap-2">
               <p className="text-xs text-muted">Secret</p>
